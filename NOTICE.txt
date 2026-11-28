@@ -1,0 +1,30 @@
+XSLT Pipeline Runner - third-party notices
+==========================================
+
+This application is distributed under the MIT licence (see LICENSE).
+It bundles the following third-party software, each under its own licence.
+The generated file third-party/THIRD-PARTY.txt (if present) lists every
+library in this build with its licence; it is the authoritative list.
+
+Saxon-HE
+  Copyright (c) Saxonica Limited.
+  Licence: Mozilla Public License, version 2.0 - https://www.mozilla.org/MPL/2.0/
+  Distributed here UNMODIFIED, as an unchanged jar file.
+  Source code: https://github.com/Saxonica/Saxon-HE (every release publishes
+  a source zip). If you receive this application in executable form, the
+  source of Saxon-HE is available from that address.
+
+XML Resolver (org.xmlresolver) and other Saxon-HE dependencies
+  Licences as listed in third-party/THIRD-PARTY.txt (xmlresolver is
+  Apache License 2.0). Licence texts are in third-party/ where available.
+
+OpenJFX (JavaFX)
+  Licence: GNU General Public License v2 with the Classpath Exception.
+  Source code: https://github.com/openjdk/jfx
+
+Java runtime (OpenJDK, bundled by jpackage in the "runtime" folder)
+  Licence: GNU General Public License v2 with the Classpath Exception.
+  The runtime's own legal notices are in its "legal" folder.
+
+"Saxon" is a product of Saxonica Limited. This application is an independent
+project and is not affiliated with or endorsed by Saxonica.
